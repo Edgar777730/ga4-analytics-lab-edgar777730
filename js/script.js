@@ -1,6 +1,6 @@
 'use strict';
 
-const ENDPOINT = 'https://google.com';
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbwUyzk1M6R5qyYIok1Q0E6G_NDPXcsg-tBI7O5v8VHq91tgy_S_qUwGZqU25qoUroVo/exec';
 
 function makeRequestId() {
   if (window.crypto?.randomUUID) {
